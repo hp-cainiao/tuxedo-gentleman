@@ -1,0 +1,344 @@
+{
+  "project_name": "tuxedo-gentleman-cursors",
+  "display_name": "礼服小绅士鼠标光标",
+  "theme": "礼服小绅士鼠标光标 / Tuxedo Gentleman Cursors",
+  "scheme_name": "TuxedoGentlemanCursors",
+  "platform": "Windows 10 / 11",
+  "asset_type": ".cur 静态光标（可安装）",
+  "source": "礼服小绅士 17 状态透明 PNG 设计母版",
+  "master_resolution": "1024x1024",
+  "static_cur_sizes": [
+    32,
+    48,
+    64,
+    128,
+    256
+  ],
+  "encoding": "32bpp BGRA BMP + AND mask；热点按 1024px 母版等比缩放并四舍五入",
+  "state_count": 17,
+  "states": [
+    {
+      "id": 1,
+      "file": "normal_select.cur",
+      "master": "normal_select.png",
+      "name_zh": "普通选择",
+      "windows_role": "Normal select",
+      "registry_key": "Arrow",
+      "design": "礼服绅士抱象牙白箭头",
+      "hotspot_1024": [
+        69,
+        96
+      ],
+      "hotspot_256": [
+        17,
+        24
+      ],
+      "hotspot_note": "箭头左上尖端",
+      "animated": false
+    },
+    {
+      "id": 2,
+      "file": "help_select.cur",
+      "master": "help_select.png",
+      "name_zh": "帮助选择",
+      "windows_role": "Help select",
+      "registry_key": "Help",
+      "design": "箭头与香槟金问号",
+      "hotspot_1024": [
+        59,
+        86
+      ],
+      "hotspot_256": [
+        15,
+        22
+      ],
+      "hotspot_note": "箭头左上尖端",
+      "animated": false
+    },
+    {
+      "id": 3,
+      "file": "working_in_background.cur",
+      "master": "working_in_background.png",
+      "name_zh": "后台运行",
+      "windows_role": "Working in background",
+      "registry_key": "AppStarting",
+      "design": "箭头与香槟金等待环",
+      "hotspot_1024": [
+        60,
+        91
+      ],
+      "hotspot_256": [
+        15,
+        23
+      ],
+      "hotspot_note": "箭头左上尖端",
+      "animated": false
+    },
+    {
+      "id": 4,
+      "file": "busy.cur",
+      "master": "busy.png",
+      "name_zh": "忙碌",
+      "windows_role": "Busy",
+      "registry_key": "Wait",
+      "design": "礼服绅士与香槟金等待环",
+      "hotspot_1024": [
+        317,
+        735
+      ],
+      "hotspot_256": [
+        79,
+        184
+      ],
+      "hotspot_note": "等待环中心",
+      "animated": false
+    },
+    {
+      "id": 5,
+      "file": "precision_select.cur",
+      "master": "precision_select.png",
+      "name_zh": "精确选择",
+      "windows_role": "Precision select",
+      "registry_key": "Crosshair",
+      "design": "象牙白十字与迷你礼服绅士",
+      "hotspot_1024": [
+        388,
+        403
+      ],
+      "hotspot_256": [
+        97,
+        101
+      ],
+      "hotspot_note": "十字交点",
+      "animated": false
+    },
+    {
+      "id": 6,
+      "file": "text_select.cur",
+      "master": "text_select.png",
+      "name_zh": "文本选择",
+      "windows_role": "Text select",
+      "registry_key": "IBeam",
+      "design": "礼服绅士扶 I 形光标",
+      "hotspot_1024": [
+        311,
+        527
+      ],
+      "hotspot_256": [
+        78,
+        132
+      ],
+      "hotspot_note": "I 形竖线中心",
+      "animated": false
+    },
+    {
+      "id": 7,
+      "file": "handwriting.cur",
+      "master": "handwriting.png",
+      "name_zh": "手写",
+      "windows_role": "Pen",
+      "registry_key": "NWPen",
+      "design": "礼服绅士抱香槟金钢笔",
+      "hotspot_1024": [
+        79,
+        138
+      ],
+      "hotspot_256": [
+        20,
+        34
+      ],
+      "hotspot_note": "钢笔左上笔尖",
+      "animated": false
+    },
+    {
+      "id": 8,
+      "file": "unavailable.cur",
+      "master": "unavailable.png",
+      "name_zh": "不可用",
+      "windows_role": "Unavailable",
+      "registry_key": "No",
+      "design": "礼服绅士举手与红色禁止符",
+      "hotspot_1024": [
+        281,
+        558
+      ],
+      "hotspot_256": [
+        70,
+        140
+      ],
+      "hotspot_note": "禁止符中心",
+      "animated": false
+    },
+    {
+      "id": 9,
+      "file": "vertical_resize.cur",
+      "master": "vertical_resize.png",
+      "name_zh": "垂直调整",
+      "windows_role": "Vertical resize",
+      "registry_key": "SizeNS",
+      "design": "上下双向箭头",
+      "hotspot_1024": [
+        295,
+        525
+      ],
+      "hotspot_256": [
+        74,
+        131
+      ],
+      "hotspot_note": "上下双向箭头中心",
+      "animated": false
+    },
+    {
+      "id": 10,
+      "file": "horizontal_resize.cur",
+      "master": "horizontal_resize.png",
+      "name_zh": "水平调整",
+      "windows_role": "Horizontal resize",
+      "registry_key": "SizeWE",
+      "design": "左右双向箭头",
+      "hotspot_1024": [
+        506,
+        773
+      ],
+      "hotspot_256": [
+        126,
+        193
+      ],
+      "hotspot_note": "左右双向箭头中心",
+      "animated": false
+    },
+    {
+      "id": 11,
+      "file": "diagonal_resize_nwse.cur",
+      "master": "diagonal_resize_nwse.png",
+      "name_zh": "斜向调整 ↖↘",
+      "windows_role": "Diagonal resize 1",
+      "registry_key": "SizeNWSE",
+      "design": "左上至右下双向箭头",
+      "hotspot_1024": [
+        412,
+        585
+      ],
+      "hotspot_256": [
+        103,
+        146
+      ],
+      "hotspot_note": "双向箭头中点",
+      "animated": false
+    },
+    {
+      "id": 12,
+      "file": "diagonal_resize_nesw.cur",
+      "master": "diagonal_resize_nesw.png",
+      "name_zh": "斜向调整 ↗↙",
+      "windows_role": "Diagonal resize 2",
+      "registry_key": "SizeNESW",
+      "design": "右上至左下双向箭头",
+      "hotspot_1024": [
+        355,
+        458
+      ],
+      "hotspot_256": [
+        89,
+        114
+      ],
+      "hotspot_note": "双向箭头中点",
+      "animated": false
+    },
+    {
+      "id": 13,
+      "file": "move.cur",
+      "master": "move.png",
+      "name_zh": "移动",
+      "windows_role": "Move",
+      "registry_key": "SizeAll",
+      "design": "四向移动箭头",
+      "hotspot_1024": [
+        336,
+        642
+      ],
+      "hotspot_256": [
+        84,
+        160
+      ],
+      "hotspot_note": "四向箭头交点",
+      "animated": false
+    },
+    {
+      "id": 14,
+      "file": "alternate_select.cur",
+      "master": "alternate_select.png",
+      "name_zh": "候选选择",
+      "windows_role": "Alternative select",
+      "registry_key": "UpArrow",
+      "design": "礼服绅士指向上箭头",
+      "hotspot_1024": [
+        282,
+        76
+      ],
+      "hotspot_256": [
+        70,
+        19
+      ],
+      "hotspot_note": "向上箭头顶端",
+      "animated": false
+    },
+    {
+      "id": 15,
+      "file": "link_select.cur",
+      "master": "link_select.png",
+      "name_zh": "链接选择",
+      "windows_role": "Link select",
+      "registry_key": "Hand",
+      "design": "礼服绅士伸出戴白手套的食指",
+      "hotspot_1024": [
+        89,
+        215
+      ],
+      "hotspot_256": [
+        22,
+        54
+      ],
+      "hotspot_note": "食指左上指尖",
+      "animated": false
+    },
+    {
+      "id": 16,
+      "file": "location_select.cur",
+      "master": "location_select.png",
+      "name_zh": "位置选择",
+      "windows_role": "Location select",
+      "registry_key": "Pin",
+      "design": "礼服绅士与定位针",
+      "hotspot_1024": [
+        277,
+        910
+      ],
+      "hotspot_256": [
+        69,
+        228
+      ],
+      "hotspot_note": "定位针下端针尖",
+      "animated": false
+    },
+    {
+      "id": 17,
+      "file": "person_select.cur",
+      "master": "person_select.png",
+      "name_zh": "个人选择",
+      "windows_role": "Person select",
+      "registry_key": "Person",
+      "design": "礼服绅士托起人物标识",
+      "hotspot_1024": [
+        255,
+        472
+      ],
+      "hotspot_256": [
+        64,
+        118
+      ],
+      "hotspot_note": "人物标识中心",
+      "animated": false
+    }
+  ]
+}

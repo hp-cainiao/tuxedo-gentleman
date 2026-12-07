@@ -1,0 +1,43 @@
+﻿礼服小绅士鼠标光标
+Tuxedo Gentleman Cursors
+========================================
+
+项目名称：tuxedo-gentleman-cursors
+发布文件：tuxedo-gentleman-cursors.zip
+Windows 方案：TuxedoGentlemanCursors
+
+完整解压压缩包后，打开 tuxedo-gentleman-cursors 文件夹。
+
+一键安装（推荐）
+  双击「双击安装.bat」，复制并应用 17 种状态的指针。
+  安装位置：%LOCALAPPDATA%\Microsoft\Windows\Cursors\TuxedoGentlemanCursors
+
+INF 安装
+  右键「右键安装.inf」→ 安装。
+  Windows 11 可先点「显示更多选项」；此方式可能需要管理员权限。
+  再打开「鼠标属性 → 指针」，选择 TuxedoGentlemanCursors 并应用。
+
+恢复系统指针
+  在「鼠标属性 → 指针 → 方案」选择「Windows 默认（系统方案）」并应用。
+
+主题规格
+  17 种静态光标，每个包含 32 / 48 / 64 / 128 / 256px 五档透明图像。
+  PNG 设计母版为 1024×1024 RGBA，位于 cursor_assets\masters\。
+  全部 85 档图像已通过 Windows 加载、尺寸和点击热点验证。
+
+预览与编辑
+  总览.png：17 种状态总览。
+  小尺寸预览.png：Windows 实际渲染的浅色、深色背景效果。
+  热点总览.png：红色十字标出的点击位置。
+  README.md：完整的安装、编辑和发布说明。
+
+重新导出
+  安装 Python 和 Pillow 后，在项目目录依次运行：
+  python -B build_cursors.py
+  python -B verify_cursors.py
+  python -B package_cursors.py
+
+  热点修改位置：manifest.json 中的 hotspot_1024。
+  重新导出后，运行安装脚本更新系统使用的指针。
+
+部分软件会自行绘制光标，可能显示应用自身的指针。

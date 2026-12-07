@@ -1,0 +1,18 @@
+﻿序号,文件名,中文状态,Windows角色,注册表键,图案动作,热点(1024基准),热点(256基准),热点依据,.cur大小
+1,normal_select.cur,普通选择,Normal select,Arrow,礼服绅士抱象牙白箭头,"69,96","17,24",箭头左上尖端,368926
+2,help_select.cur,帮助选择,Help select,Help,箭头与香槟金问号,"59,86","15,22",箭头左上尖端,368926
+3,working_in_background.cur,后台运行,Working in background,AppStarting,箭头与香槟金等待环,"60,91","15,23",箭头左上尖端,368926
+4,busy.cur,忙碌,Busy,Wait,礼服绅士与香槟金等待环,"317,735","79,184",等待环中心,368926
+5,precision_select.cur,精确选择,Precision select,Crosshair,象牙白十字与迷你礼服绅士,"388,403","97,101",十字交点,368926
+6,text_select.cur,文本选择,Text select,IBeam,礼服绅士扶 I 形光标,"311,527","78,132",I 形竖线中心,368926
+7,handwriting.cur,手写,Pen,NWPen,礼服绅士抱香槟金钢笔,"79,138","20,34",钢笔左上笔尖,368926
+8,unavailable.cur,不可用,Unavailable,No,礼服绅士举手与红色禁止符,"281,558","70,140",禁止符中心,368926
+9,vertical_resize.cur,垂直调整,Vertical resize,SizeNS,上下双向箭头,"295,525","74,131",上下双向箭头中心,368926
+10,horizontal_resize.cur,水平调整,Horizontal resize,SizeWE,左右双向箭头,"506,773","126,193",左右双向箭头中心,368926
+11,diagonal_resize_nwse.cur,斜向调整 ↖↘,Diagonal resize 1,SizeNWSE,左上至右下双向箭头,"412,585","103,146",双向箭头中点,368926
+12,diagonal_resize_nesw.cur,斜向调整 ↗↙,Diagonal resize 2,SizeNESW,右上至左下双向箭头,"355,458","89,114",双向箭头中点,368926
+13,move.cur,移动,Move,SizeAll,四向移动箭头,"336,642","84,160",四向箭头交点,368926
+14,alternate_select.cur,候选选择,Alternative select,UpArrow,礼服绅士指向上箭头,"282,76","70,19",向上箭头顶端,368926
+15,link_select.cur,链接选择,Link select,Hand,礼服绅士伸出戴白手套的食指,"89,215","22,54",食指左上指尖,368926
+16,location_select.cur,位置选择,Location select,Pin,礼服绅士与定位针,"277,910","69,228",定位针下端针尖,368926
+17,person_select.cur,个人选择,Person select,Person,礼服绅士托起人物标识,"255,472","64,118",人物标识中心,368926
